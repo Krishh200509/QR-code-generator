@@ -24,19 +24,16 @@ Make sure you have the following installed before running the project:
      ```bash
      python --version
      ```
-2. **Git** *(optional, for cloning the repo)*
-   - Download from: [git-scm.com/downloads](https://git-scm.com/downloads)
-3. **Required Python Libraries:**
+
+2. **Required Python Libraries:**
    - [`qrcode`](https://pypi.org/project/qrcode/) — Generates the QR code matrix.
    - [`Pillow`](https://pypi.org/project/pillow/) — Renders the QR code and exports it as a `.png` image.
 
 ---
 
-## Installation
+## How to Use
 
-### 1. Download the Project
-
-**Option A: Clone with Git**
-```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+1. Open a terminal or command prompt inside the folder containing your script.
+2. Run the generator:
+   ```bash
+   python qr_generator.py
