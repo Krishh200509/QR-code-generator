@@ -37,3 +37,9 @@ Make sure you have the following installed before running the project:
 2. Run the generator:
    ```bash
    python qr_code.py
+
+## Sample Output
+
+A sample generated QR code is included in this repository so you can preview the output right away:
+
+![Sample QR Code Output](meme.png)
