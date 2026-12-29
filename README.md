@@ -36,4 +36,4 @@ Make sure you have the following installed before running the project:
 1. Open a terminal or command prompt inside the folder containing your script.
 2. Run the generator:
    ```bash
-   python qr_generator.py
+   python qr_code.py
